@@ -5,18 +5,18 @@ A modern, type-safe Next.js starter template designed for AI-driven development.
 ## Features
 
 - **Package Manager**: Bun 1.3.14
-- **Framework**: Next.js 16.4.3 with App Router
-- **Runtime**: React 19.2.8, React DOM 19.2.8
+- **Framework**: Next.js 16.5.1 with App Router
+- **Runtime**: React 19.3.1, React DOM 19.3.1
 - **Language**: TypeScript 5.9.3
-- **API Framework**: Hono 4.13.14
+- **API Framework**: Hono 4.13.27
 - **API Validation**: @hono/zod-validator 0.9.1
 - **UI Components**: shadcn/ui
-- **Styling**: Tailwind CSS 4.3.3
-- **Form Management**: React Hook Form 7.84.0
+- **Styling**: Tailwind CSS 4.3.5
+- **Form Management**: React Hook Form 7.93.0
 - **Form Validation**: Zod 4.6.7
-- **Icons**: lucide-react 1.28.0
-- **Linting & Formatting**: Biome 2.6.4, Markuplint 5.4.0
-- **Testing**: Playwright 1.61.1, Bun test runner
+- **Icons**: lucide-react 1.92.0
+- **Linting & Formatting**: Biome 2.6.11, Markuplint 5.9.0
+- **Testing**: Playwright 1.66.0, Bun test runner
 - **Supply Chain Security**: Bun Security Scanner 1.1.2, Minimum Release Age
 
 ## Getting Started
