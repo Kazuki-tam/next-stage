@@ -3,11 +3,11 @@
 ## Project Overview
 
 **Key Technologies:**
-- Framework: Next.js 16.4.3 with App Router
+- Framework: Next.js 16.5.1 with App Router
 - Runtime: React 19.2.8, React DOM 19.2.8
 - Language: TypeScript 5.9.3
 - Package Manager: Bun 1.3.14
-- API Framework: Hono 4.13.14
+- API Framework: Hono 4.13.27
 - API Validation: @hono/zod-validator 0.9.1
 - UI Components: shadcn/ui with Radix UI
 - Styling: Tailwind CSS 4.3.3

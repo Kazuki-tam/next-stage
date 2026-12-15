@@ -43,14 +43,14 @@ bun run upgradeps       # Upgrade dependencies interactively
 
 ## Architecture Overview
 
-This is a modern Next.js 16.4.3 starter template designed for AI-driven development with the following architecture:
+This is a modern Next.js 16.5.1 starter template designed for AI-driven development with the following architecture:
 
 ### Core Stack
 - **Package Manager**: Bun 1.3.14
-- **Framework**: Next.js 16.4.3 with App Router
+- **Framework**: Next.js 16.5.1 with App Router
 - **Runtime**: React 19.2.8, React DOM 19.2.8
 - **Language**: TypeScript 5.9.3 with strict mode
-- **API**: Hono 4.13.14 with @hono/zod-validator 0.9.1
+- **API**: Hono 4.13.27 with @hono/zod-validator 0.9.1
 - **UI**: shadcn/ui with Radix UI primitives
 - **Styling**: Tailwind CSS v4.3.3
 - **Forms**: React Hook Form 7.84.0 + Zod 4.6.7 validation

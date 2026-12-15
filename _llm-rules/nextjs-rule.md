@@ -8,12 +8,12 @@ alwaysApply: true
 
 ## Technology Stack
 - **Package Manager**: Bun 1.3.14
-- **Framework**: Next.js 16.4.3 with App Router
+- **Framework**: Next.js 16.5.1 with App Router
 - **Language**: TypeScript 5.9.3
 - **Runtime**: React 19.2.8, React DOM 19.2.8
 - **UI Components**: shadcn/ui with Radix UI
 - **Styling**: Tailwind CSS 4.3.3
-- **API & Middleware**: Hono 4.13.14
+- **API & Middleware**: Hono 4.13.27
 - **API Validation**: @hono/zod-validator 0.9.1
 - **Form Management**: React Hook Form 7.84.0
 - **Form Validation**: Zod 4.6.7
