@@ -6,8 +6,8 @@
 - Framework: Next.js 16.5.1 with App Router
 - Runtime: React 19.3.1, React DOM 19.3.1
 - Language: TypeScript 5.9.3
-- Package Manager: Bun 1.3.14
-- API Framework: Hono 4.13.27
+- Package Manager: Bun 1.4.5
+- API Framework: Hono 5.0.3
 - API Validation: @hono/zod-validator 0.9.1
 - UI Components: shadcn/ui with Radix UI
 - Styling: Tailwind CSS 4.3.5

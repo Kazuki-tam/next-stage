@@ -7,13 +7,13 @@ alwaysApply: true
 # Next.js Project Conventions
 
 ## Technology Stack
-- **Package Manager**: Bun 1.3.14
+- **Package Manager**: Bun 1.4.5
 - **Framework**: Next.js 16.5.1 with App Router
 - **Language**: TypeScript 5.9.3
 - **Runtime**: React 19.3.1, React DOM 19.3.1
 - **UI Components**: shadcn/ui with Radix UI
 - **Styling**: Tailwind CSS 4.3.5
-- **API & Middleware**: Hono 4.13.27
+- **API & Middleware**: Hono 5.0.3
 - **API Validation**: @hono/zod-validator 0.9.1
 - **Form Management**: React Hook Form 7.93.0
 - **Form Validation**: Zod 4.6.7
