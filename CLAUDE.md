@@ -48,15 +48,15 @@ This is a modern Next.js 16.5.1 starter template designed for AI-driven developm
 ### Core Stack
 - **Package Manager**: Bun 1.3.14
 - **Framework**: Next.js 16.5.1 with App Router
-- **Runtime**: React 19.2.8, React DOM 19.2.8
+- **Runtime**: React 19.3.1, React DOM 19.3.1
 - **Language**: TypeScript 5.9.3 with strict mode
 - **API**: Hono 4.13.27 with @hono/zod-validator 0.9.1
 - **UI**: shadcn/ui with Radix UI primitives
-- **Styling**: Tailwind CSS v4.3.3
-- **Forms**: React Hook Form 7.84.0 + Zod 4.6.7 validation
-- **Icons**: lucide-react 1.28.0
-- **Quality**: Biome 2.6.4 (linting/formatting) + Markuplint 5.4.0
-- **Testing**: Playwright 1.61.1 + Bun test runner
+- **Styling**: Tailwind CSS v4.3.5
+- **Forms**: React Hook Form 7.93.0 + Zod 4.6.7 validation
+- **Icons**: lucide-react 1.92.0
+- **Quality**: Biome 2.6.11 (linting/formatting) + Markuplint 5.9.0
+- **Testing**: Playwright 1.66.0 + Bun test runner
 
 ### Key Architectural Patterns
 

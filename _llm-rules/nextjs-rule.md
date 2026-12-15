@@ -10,18 +10,18 @@ alwaysApply: true
 - **Package Manager**: Bun 1.3.14
 - **Framework**: Next.js 16.5.1 with App Router
 - **Language**: TypeScript 5.9.3
-- **Runtime**: React 19.2.8, React DOM 19.2.8
+- **Runtime**: React 19.3.1, React DOM 19.3.1
 - **UI Components**: shadcn/ui with Radix UI
-- **Styling**: Tailwind CSS 4.3.3
+- **Styling**: Tailwind CSS 4.3.5
 - **API & Middleware**: Hono 4.13.27
 - **API Validation**: @hono/zod-validator 0.9.1
-- **Form Management**: React Hook Form 7.84.0
+- **Form Management**: React Hook Form 7.93.0
 - **Form Validation**: Zod 4.6.7
-- **Styling Utilities**: class-variance-authority 0.7.1, clsx 2.1.1, tailwind-merge 3.6.0
+- **Styling Utilities**: class-variance-authority 0.7.1, clsx 2.1.1, tailwind-merge 3.7.3
 - **Theming**: next-themes 0.4.6
-- **Linting & Formatting**: Biome 2.6.4, markuplint 5.4.0
-- **Testing**: Playwright 1.61.1, Bun test runner
-- **Icons**: lucide-react 1.28.0
+- **Linting & Formatting**: Biome 2.6.11, markuplint 5.9.0
+- **Testing**: Playwright 1.66.0, Bun test runner
+- **Icons**: lucide-react 1.92.0
 
 ## Code Style and Structure
 
