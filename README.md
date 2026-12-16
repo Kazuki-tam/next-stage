@@ -5,7 +5,7 @@ A modern, type-safe Next.js starter template designed for AI-driven development.
 ## Features
 
 - **Package Manager**: Bun 1.4.5
-- **Framework**: Next.js 16.5.1 with App Router
+- **Framework**: Next.js 16.5.2 with App Router
 - **Runtime**: React 19.3.1, React DOM 19.3.1
 - **Language**: TypeScript 5.9.3
 - **API Framework**: Hono 5.0.3

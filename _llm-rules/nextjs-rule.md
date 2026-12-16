@@ -8,7 +8,7 @@ alwaysApply: true
 
 ## Technology Stack
 - **Package Manager**: Bun 1.4.5
-- **Framework**: Next.js 16.5.1 with App Router
+- **Framework**: Next.js 16.5.2 with App Router
 - **Language**: TypeScript 5.9.3
 - **Runtime**: React 19.3.1, React DOM 19.3.1
 - **UI Components**: shadcn/ui with Radix UI
