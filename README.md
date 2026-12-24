@@ -101,35 +101,21 @@ To protect against newly published malicious packages, this project enforces a m
 
 ```toml
 [install]
-# Only install package versions published at least 1 day ago (1440 minutes)
-minimumReleaseAge = 1440
+# Only install package versions published at least 3 days ago (value is in seconds)
+minimumReleaseAge = 259200
 ```
 
-This helps mitigate supply chain attacks by ensuring packages have been publicly available long enough for the community to detect potential issues.
+This helps mitigate supply chain attacks by ensuring packages have been publicly available long enough for the community to detect potential issues. It applies when versions are resolved; packages already in `bun.lock` are not affected.
 
-### Trusted Packages (Exclusions)
+### Installing a Release Early
 
-Well-established packages from trusted organizations bypass the minimum age requirement:
+No package is exempt by default, because popular packages are attractive targets too. When you need a release sooner:
+
+- **Security fixes**: run `bun audit fix`, which installs a safe version even if it is newer than the minimum release age.
+- **Other releases**: exempt the exact version you have vetted, including any platform packages it depends on, and remove the entry afterwards:
 
 ```toml
-minimumReleaseAgeExcludes = [
-  "@types/bun",
-  "typescript",
-  "@playwright/test",
-  "react",
-  "react-dom",
-  "next",
-  "@types/node",
-  "@types/react",
-  "@types/react-dom",
-  "tailwindcss",
-  "@tailwindcss/postcss",
-  "@biomejs/biome",
-  "hono",
-  "@hono/zod-validator",
-  "zod",
-  "react-hook-form",
-]
+minimumReleaseAgeExcludes = ["hono@5.0.5"]
 ```
 
 For more details, see [Bun's bunfig.toml documentation](https://bun.sh/docs/runtime/bunfig#install-security-scanner).
